@@ -242,5 +242,53 @@ Thank you.`
       ],
       Chinese: []
     }
+  },
+  {
+    category: "ITP information",
+    templates: {
+      English: [
+        {
+          id: "en-ITPinformation-1",
+          name: "ITP information",
+          content: `ITP information
+Name:
+Email:
+Company:
+Site ID: `
+        }
+      ],
+      Chinese: []
+    }
+  },
+  {
+    category: "Firewall Status Report",
+    templates: {
+      English: [
+        {
+          id: "en-FirewallStatusReport-1",
+          name: "Firewall Status Report",
+          content: `Dear JP team,
+
+ITP information
+Name:
+Email:
+Company:
+Site ID: 
+
+We've received the FW alert from as below:
+=====================================================================
+■ Alert Information
+xx
+==================================================================
+
+The firewall alert has now recovered. At the same time, we have sent emails and called out to ITP to fill out the Network Enquiry Sheet but the ITP has not responded.
+
+Regarding the situation, kindly convey the above update to KOAN, since the firewall has recovered from now, seek for KOAN approval to close this case.
+
+Thank you.`
+        }
+      ],
+      Chinese: []
+    }
   }
 ];
