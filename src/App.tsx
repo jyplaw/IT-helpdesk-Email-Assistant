@@ -7,7 +7,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { generateEmailDraft } from './services/geminiService';
 import { checkSensitivity, getSensitiveMatches } from './utils/sensitivityChecker';
-import { Copy, Download, Save, Pencil, FileText, FileOutput, ChevronLeft, ChevronRight, Search, X, Languages, Sparkles, Wrench, ChevronUp } from 'lucide-react';
+import { Copy, Download, Save, Pencil, FileText, FileOutput, ChevronLeft, ChevronRight, Search, X, Languages, Sparkles, Wrench, ChevronUp, AlertTriangle } from 'lucide-react';
 import { PRESET_TEMPLATES, DraftTemplate } from './constants/templates';
 import { ESCALATION_TEMPLATES } from './constants/escalation_templates';
 import * as OpenCC from 'opencc-js';
@@ -350,6 +350,14 @@ export default function App() {
                     ) : (
                       generatedDraft || <span className="text-slate-500 italic">Click Generate to create your draft...</span>
                     )}
+                  </div>
+
+                  {/* AI Disclaimer */}
+                  <div className="mb-4 flex items-start gap-2 text-xs text-amber-500/80 bg-amber-500/10 p-3 rounded-lg border border-amber-500/20">
+                     <AlertTriangle size={16} className="shrink-0 mt-0.5" />
+                     <p>
+                        <strong className="text-amber-500">Disclaimer:</strong> The generated draft is created by AI and might contain mistakes. Please review it carefully before you use it.
+                     </p>
                   </div>
                   
                   {/* Chinese Variant Switch */}
